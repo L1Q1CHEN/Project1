@@ -1,0 +1,36 @@
+ALPHA_VANTAGE_API_KEY=X4BKALGQRTO7XU16
+FRED_API_KEY=3f0c1d7a6e3c5467f8837dc2e2fdf143
+
+
+
+Quantitative_Research_Project/
+│
+├── data/
+│   ├── raw/
+│   │   ├── jpm_prices.csv
+│   │   ├── treasury_yield.csv
+│   │   └── vix.csv
+│   │
+│   └── processed/
+│       ├── cleaned_data.csv
+│       ├── jpm_features.csv
+│       └── outlier_report.csv
+│
+├── scripts/
+│   ├── collect_data.py
+│   └── preprocess_data.py
+│
+├── figures/
+│
+├── documents/
+│   ├── Data_Requirement_Specification.md
+│   └── Feature_Engineering_Documentation.md
+│
+├── .github/
+│   └── workflows/
+│       └── preprocessing.yml
+│
+├── requirements.txt
+├── .env
+├── .gitignore
+└── README.md
